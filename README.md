@@ -1,11 +1,33 @@
-- 👋 Hi, I’m @Liran Ben-Zion
-- About me:
+![Liran Ben-Zion — Senior Data Scientist | Applied AI, LLMs and AI Agents](./profile-banner.svg)
 
-  I am a Data scientist researcher and Natural Language Processing algorithm developer, with hands on experience in developing NLP systems applications.    Researched and developed end-to-end solutions using state of the art deep learning algorithms for text processing and data mining. Graduated M.Sc. and B.Sc. with honors from Ben-Gurion University with a thesis in the field of data science.
-- 🌱 I’m currently working on Data Science Group
+I’m a **Senior Data Scientist** working at the intersection of machine learning, NLP and applied AI. I build end-to-end AI systems — from research and experimentation to evaluation, deployment and monitoring — with an emphasis on reliability and measurable business impact.
 
+M.Sc. and B.Sc. with honors, Ben-Gurion University of the Negev.
 
-<!---
-Liranbz/Liranbz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[**LinkedIn**](https://www.linkedin.com/in/liran-ben-zion-695a16102/) · [**Public projects**](https://github.com/Liranbz?tab=repositories&type=public)
+
+## Focus areas
+
+| Applied AI & LLMs | Agentic systems |
+| :--- | :--- |
+| NLP, transformers, information extraction, model routing and parameter-efficient fine-tuning. | Tool calling, orchestration, state management, human-in-the-loop review and reliable execution. |
+| **Evaluation & AI security** | **Machine learning in production** |
+| LLM and agent evaluation, error analysis, guardrails, prompt-injection resilience and secure retrieval. | Forecasting, predictive modeling, feature engineering, explainability and model monitoring. |
+
+## Selected work
+
+**[AI Security Notes](https://github.com/Liranbz/ai-security-notes)** &nbsp; · &nbsp; *AI security learning series*
+
+Hands-on Hebrew-language notes, diagrams and notebooks exploring the OWASP LLM risks, prompt injection, excessive agency and ML-based detection using synthetic data.
+
+## Technology stack
+
+| Area | Tools |
+| :--- | :--- |
+| Languages & ML | `Python` · `PyTorch` · `scikit-learn` · `CatBoost` · `XGBoost` |
+| NLP & GenAI | `Hugging Face` · `Transformers` · `Sentence Transformers` · `LoRA / QLoRA` |
+| Engineering & deployment | `Azure ML` · `Azure Functions` · `Git` · `Docker` |
+
+---
+
+*Research-minded. Production-oriented. Focused on building AI that can be evaluated, trusted and maintained.*
