@@ -6,6 +6,26 @@ M.Sc. and B.Sc. with honors, Ben-Gurion University of the Negev.
 
 [**Interactive portfolio & demos ↗**](https://liranbz.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/liran-ben-zion-695a16102/) · [**Public projects**](https://github.com/Liranbz?tab=repositories&type=public)
 
+## Research portfolio
+
+[![Agent Eval Lab — policy-aware trajectory evaluation, 36 synthetic traces, 7 unit tests](./cards/agent-eval.svg)](https://github.com/Liranbz/agent-eval-lab)
+
+[**Live demo**](https://liranbz.github.io/demos/agent-eval/) · [**Source and documentation**](https://github.com/Liranbz/agent-eval-lab)
+
+[![Secure Hybrid RAG — permission-first retrieval with BM25, vector proxy and RRF, 29 synthetic queries, 15 unit tests](./cards/secure-rag.svg)](https://github.com/Liranbz/secure-hybrid-rag)
+
+[**Live demo**](https://liranbz.github.io/demos/secure-rag/) · [**Source and documentation**](https://github.com/Liranbz/secure-hybrid-rag)
+
+[![Trust Boundary Lab — defensive AI authorization and policy conformance across 47 synthetic proposals, 21 unit tests](./cards/trust-boundary.svg)](https://github.com/Liranbz/ai-security-benchmark)
+
+[**Live demo**](https://liranbz.github.io/demos/ai-security/) · [**Source and documentation**](https://github.com/Liranbz/ai-security-benchmark)
+
+[![AI Security Notes — English OWASP learning series covering LLM risks, prompt injection, ML detection and excessive agency](./cards/owasp.svg)](https://github.com/Liranbz/ai-security-notes)
+
+[**Source and documentation**](https://github.com/Liranbz/ai-security-notes)
+
+*The research labs use synthetic, reproducible demonstrations rather than performance benchmarks of live models.*
+
 ## Focus areas
 
 | Applied AI & LLMs | Agentic systems |
@@ -13,16 +33,6 @@ M.Sc. and B.Sc. with honors, Ben-Gurion University of the Negev.
 | NLP, transformers, information extraction, model routing and parameter-efficient fine-tuning. | Tool calling, orchestration, state management, human-in-the-loop review and reliable execution. |
 | **Evaluation & AI security** | **Machine learning in production** |
 | LLM and agent evaluation, error analysis, guardrails, prompt-injection resilience and secure retrieval. | Forecasting, predictive modeling, feature engineering, explainability and model monitoring. |
-
-## Selected work
-
-| Project | What it explores |
-| :--- | :--- |
-| [**Agent Eval Lab**](https://github.com/Liranbz/agent-eval-lab) | Partial-order trajectory evaluation, approval gates, idempotency, paired regression analysis and trace inspector. [Demo](https://liranbz.github.io/demos/agent-eval/) |
-| [**Secure Hybrid RAG**](https://github.com/Liranbz/secure-hybrid-rag) | BM25, dense-vector proxy, RRF, authorization-first retrieval and citation evaluation. [Demo](https://liranbz.github.io/demos/secure-rag/) |
-| [**AI Security Notes**](https://github.com/Liranbz/ai-security-notes) | Hebrew learning series on OWASP LLM risks, prompt injection, excessive agency and ML detection. |
-
-*The labs use synthetic, reproducible demonstration data rather than live LLM performance benchmarks.*
 
 ## Technology stack
 
