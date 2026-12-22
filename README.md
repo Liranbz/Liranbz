@@ -4,7 +4,7 @@ I’m a **Senior Data Scientist** working at the intersection of machine learnin
 
 M.Sc. and B.Sc. with honors, Ben-Gurion University of the Negev.
 
-[**LinkedIn**](https://www.linkedin.com/in/liran-ben-zion-695a16102/) · [**Public projects**](https://github.com/Liranbz?tab=repositories&type=public)
+[**Interactive portfolio & demos ↗**](https://liranbz.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/liran-ben-zion-695a16102/) · [**Public projects**](https://github.com/Liranbz?tab=repositories&type=public)
 
 ## Focus areas
 
@@ -16,9 +16,13 @@ M.Sc. and B.Sc. with honors, Ben-Gurion University of the Negev.
 
 ## Selected work
 
-**[AI Security Notes](https://github.com/Liranbz/ai-security-notes)** &nbsp; · &nbsp; *AI security learning series*
+| Project | What it explores |
+| :--- | :--- |
+| [**Agent Eval Lab**](https://github.com/Liranbz/agent-eval-lab) | Partial-order trajectory evaluation, approval gates, idempotency, paired regression analysis and trace inspector. [Demo](https://liranbz.github.io/demos/agent-eval/) |
+| [**Secure Hybrid RAG**](https://github.com/Liranbz/secure-hybrid-rag) | BM25, dense-vector proxy, RRF, authorization-first retrieval and citation evaluation. [Demo](https://liranbz.github.io/demos/secure-rag/) |
+| [**AI Security Notes**](https://github.com/Liranbz/ai-security-notes) | Hebrew learning series on OWASP LLM risks, prompt injection, excessive agency and ML detection. |
 
-Hands-on Hebrew-language notes, diagrams and notebooks exploring the OWASP LLM risks, prompt injection, excessive agency and ML-based detection using synthetic data.
+*The labs use synthetic, reproducible demonstration data rather than live LLM performance benchmarks.*
 
 ## Technology stack
 
