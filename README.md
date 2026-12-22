@@ -8,9 +8,9 @@ M.Sc. and B.Sc. with honors, Ben-Gurion University of the Negev.
 
 ## Research portfolio
 
-[![Agent Eval Lab — policy-aware trajectory evaluation, 36 synthetic traces, 7 unit tests](./cards/agent-eval.svg)](https://github.com/Liranbz/agent-eval-lab)
+[![Agent Eval Lab — bounded agent execution and policy-aware evaluation, 54 synthetic executions, 21 unit tests](./cards/agent-eval.svg)](https://github.com/Liranbz/agent-eval-lab)
 
-[**Live demo**](https://liranbz.github.io/demos/agent-eval/) · [**Source and documentation**](https://github.com/Liranbz/agent-eval-lab)
+[**Execution benchmark**](https://liranbz.github.io/demos/agent-runtime/) · [Original trace demo](https://liranbz.github.io/demos/agent-eval/) · [**Source and documentation**](https://github.com/Liranbz/agent-eval-lab)
 
 [![Secure Hybrid RAG — permission-first retrieval with BM25, vector proxy and RRF, 29 synthetic queries, 15 unit tests](./cards/secure-rag.svg)](https://github.com/Liranbz/secure-hybrid-rag)
 
