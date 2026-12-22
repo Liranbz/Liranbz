@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Liran Ben-Zion — Senior Data Scientist</title>
+  <desc id="description">Applied AI, LLMs, agents and reliable machine learning systems.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C30"/><stop offset="1" stop-color="#142945"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4EB8C8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#8CA6CC" stroke-opacity=".10"/></pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#536C90" stroke-opacity=".40"/>
+  <rect x="795" y="1" width="404" height="298" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#6385B4" stroke-opacity=".58" stroke-width="2">
+    <path d="M850 81L973 55 1088 110 1145 240 1007 250 894 185 850 81 1007 250 1088 110 894 185 973 55 1145 240"/>
+  </g>
+  <g fill="#1C3853" stroke="#719BC4" stroke-width="2"><circle cx="850" cy="81" r="9"/><circle cx="973" cy="55" r="10"/><circle cx="1088" cy="110" r="13"/><circle cx="1145" cy="240" r="8"/><circle cx="1007" cy="250" r="9"/><circle cx="894" cy="185" r="12"/></g>
+  <circle cx="1088" cy="110" r="5" fill="#76D7D6"/><circle cx="894" cy="185" r="5" fill="#A5B4FC"/>
+  <rect x="56" y="47" width="82" height="4" rx="2" fill="url(#accent)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="56" y="88" font-size="19" font-weight="600" letter-spacing="3.5" fill="#80D4DA">APPLIED AI &amp; DATA SCIENCE</text>
+    <text x="53" y="154" font-size="63" font-weight="700" letter-spacing="-2" fill="#F5F8FF">Liran Ben-Zion</text>
+    <text x="56" y="198" font-size="28" font-weight="500" fill="#D6E4FA">Senior Data Scientist</text>
+    <text x="56" y="247" font-size="22" fill="#A7BBD5">LLMs  /  AI Agents  /  Production ML</text>
+  </g>
+</svg>
